@@ -63,6 +63,7 @@
         <module>all</module>
         <module>examples</module>
         <module>release</module>
+        <module>coverage</module>
     </modules>
     <build>
         <plugins>
@@ -150,9 +151,6 @@
     <profiles>
         <profile>
             <id>aggregate-coverage</id>
-            <modules>
-                <module>coverage</module>
-            </modules>
             <properties>
                 <sonar.coverage.jacoco.xmlReportPaths>${maven.multiModuleProjectDirectory}/coverage/target/site/jacoco-aggregate/jacoco.xml</sonar.coverage.jacoco.xmlReportPaths>
             </properties>
